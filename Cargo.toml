@@ -3,6 +3,9 @@ name = "frusher"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+description = "Keep packages Fresh with RUst and bruSH — a concurrent CLI for APT, Flatpak, and Homebrew/Linuxbrew updates."
+keywords = ["apt", "flatpak", "homebrew", "cli", "package-manager"]
+categories = ["command-line-utilities"]
 
 [dependencies]
 tokio = { version = "1.35", features = ["full"] }
